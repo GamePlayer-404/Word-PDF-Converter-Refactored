@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# PyInstaller 构建产物（发布 zip 挂在 GitHub Releases）
+build/
+dist/
+*.spec
+
+# 分发压缩包（由 打包发布.bat 生成）
+*.zip
+
+# 运行时临时目录
+cache/
